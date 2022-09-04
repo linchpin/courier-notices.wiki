@@ -157,4 +157,4 @@ This is an automatically generated documentation for **Courier Notices**.
 
 
 ***
-> Automatically generated from source code comments on 2022-09-02 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated from source code comments on 2022-09-04 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)

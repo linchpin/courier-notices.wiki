@@ -519,4 +519,4 @@ public static get_request_param(string $key, string $default = &#039;&#039;): st
 
 
 ***
-> Automatically generated from source code comments on 2022-09-02 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated from source code comments on 2022-09-04 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
