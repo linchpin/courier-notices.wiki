@@ -89,4 +89,4 @@ public courier_notice(array $atts, string $content = null): false|string|void
 
 
 ***
-> Automatically generated from source code comments on 2022-11-14 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated from source code comments on 2022-12-29 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
