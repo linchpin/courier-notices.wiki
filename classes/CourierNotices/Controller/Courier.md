@@ -208,7 +208,7 @@ public save_post_courier_notice(int $post_id, object|array $post): mixed
 When creating new notice for a specific user, log who created it.
 
 ```php
-public wp_insert_post(int $post_id, array|object $post, bool $update): mixed
+public wp_insert_post(int $post_id, array|\WP_Post $post, bool $update): mixed
 ```
 
 
@@ -223,8 +223,8 @@ public wp_insert_post(int $post_id, array|object $post, bool $update): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$post_id` | **int** | The post ID. |
-| `$post` | **array&#124;object** | The post object. |
-| `$update` | **bool** | Whether or not to update. |
+| `$post` | **array&#124;\WP_Post** | The post object. |
+| `$update` | **bool** | Insert or Update flag. |
 
 
 
@@ -391,4 +391,4 @@ public post_class(array $classes, string $class, int $post_id): array
 
 
 ***
-> Automatically generated from source code comments on 2023-02-06 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
