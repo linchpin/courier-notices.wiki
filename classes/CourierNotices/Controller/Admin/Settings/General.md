@@ -100,6 +100,7 @@ public __construct(string $settings = &#039;courier_design&#039;): mixed
 
 
 
+
 ***
 
 ### register_actions
@@ -109,6 +110,7 @@ Initialize our plugin settings
 ```php
 public register_actions(): mixed
 ```
+
 
 
 
@@ -146,6 +148,7 @@ public show_design_sub_settings(mixed $options): mixed
 
 
 
+
 ***
 
 ### add_admin_menu
@@ -155,6 +158,7 @@ Add the options page to our settings menu
 ```php
 public add_admin_menu(): mixed
 ```
+
 
 
 
@@ -193,6 +197,7 @@ public add_settings_link(array $actions, string $plugin_file): array
 
 
 
+
 ***
 
 ### create_section
@@ -219,6 +224,7 @@ public create_section(array $args): mixed
 
 
 
+
 ***
 
 ### settings_init
@@ -228,6 +234,7 @@ Add all of our settings from the API
 ```php
 public settings_init(): mixed
 ```
+
 
 
 
@@ -259,6 +266,7 @@ public static get_styles(): mixed|void
 
 
 
+
 ***
 
 ### merge_options
@@ -266,7 +274,7 @@ public static get_styles(): mixed|void
 Preserve options when using multiple pages
 
 ```php
-public merge_options( $data): array
+public merge_options(mixed $data): array
 ```
 
 
@@ -280,7 +288,8 @@ public merge_options( $data): array
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$data` | **** |  |
+| `$data` | **mixed** |  |
+
 
 
 
@@ -305,6 +314,7 @@ private setup_general_settings(): mixed
 
 
 
+
 ***
 
 ### add_notice_title_display_options
@@ -312,7 +322,7 @@ private setup_general_settings(): mixed
 Add option title display based on each "style" of notice
 
 ```php
-private add_notice_title_display_options( $tab_section): mixed
+private add_notice_title_display_options(mixed $tab_section): mixed
 ```
 
 
@@ -326,7 +336,8 @@ private add_notice_title_display_options( $tab_section): mixed
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$tab_section` | **** |  |
+| `$tab_section` | **mixed** |  |
+
 
 
 
@@ -340,6 +351,7 @@ Design Panel
 ```php
 private setup_design_global_settings(): mixed
 ```
+
 
 
 
@@ -371,6 +383,7 @@ private setup_design_type_settings(): mixed
 
 
 
+
 ***
 
 ### add_settings_page
@@ -384,6 +397,7 @@ public static add_settings_page(): mixed
 
 
 * This method is **static**.
+
 
 
 
@@ -417,6 +431,7 @@ private static apply_tab_slug_filters(array $default_settings): array
 
 
 
+
 ***
 
 ### get_default_tab_slug
@@ -430,6 +445,7 @@ public static get_default_tab_slug(): mixed
 
 
 * This method is **static**.
+
 
 
 
@@ -461,6 +477,7 @@ $tabs Settings tabs
 
 
 
+
 ***
 
 ### get_sub_tabs
@@ -483,6 +500,7 @@ Allow for this to be extended by addons.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$parent_tab` | **string** | The parent of the sub tab to retrieve. |
+
 
 
 
@@ -515,8 +533,9 @@ public static get_request_param(string $key, string $default = &#039;&#039;): st
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

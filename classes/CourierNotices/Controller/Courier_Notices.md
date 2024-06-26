@@ -79,6 +79,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### wp_enqueue_scripts
@@ -99,6 +100,7 @@ public wp_enqueue_scripts(): mixed
 
 
 
+
 ***
 
 ### wp_enqueue_styles
@@ -108,6 +110,7 @@ Enqueue all the styles needed for the design of our courier notices within the a
 ```php
 public wp_enqueue_styles(): mixed
 ```
+
 
 
 
@@ -145,6 +148,7 @@ public add_query_vars(array $vars): array
 
 
 
+
 ***
 
 ### register_custom_post_type
@@ -154,6 +158,7 @@ Register the 'courier_notice' post type
 ```php
 public register_custom_post_type(): mixed
 ```
+
 
 
 
@@ -185,8 +190,9 @@ public register_taxonomies(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

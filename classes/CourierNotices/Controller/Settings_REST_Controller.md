@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### register_routes
@@ -52,6 +53,7 @@ public register_routes(): mixed
 
 
 
+
 ***
 
 ### permissions
@@ -61,6 +63,7 @@ Check request permissions
 ```php
 public permissions(): bool
 ```
+
 
 
 
@@ -98,6 +101,7 @@ public update_settings(\WP_REST_Request $request): string
 
 
 
+
 ***
 
 ### get_settings
@@ -124,8 +128,9 @@ public get_settings(\WP_REST_Request $request): string
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

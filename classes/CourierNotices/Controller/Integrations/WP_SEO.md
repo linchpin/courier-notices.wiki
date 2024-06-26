@@ -33,6 +33,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### exclude_courier_notice_taxonomies
@@ -40,7 +41,7 @@ public register_actions(): mixed
 Exclude Taxonomy From Yoast SEO Sitemap
 
 ```php
-public exclude_courier_notice_taxonomies( $value,  $taxonomy): bool
+public exclude_courier_notice_taxonomies(mixed $value, mixed $taxonomy): bool
 ```
 
 
@@ -54,8 +55,9 @@ public exclude_courier_notice_taxonomies( $value,  $taxonomy): bool
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$value` | **** |  |
-| `$taxonomy` | **** |  |
+| `$value` | **mixed** |  |
+| `$taxonomy` | **mixed** |  |
+
 
 
 
@@ -87,8 +89,9 @@ public exclude_courier_notice_from_search(bool $value, string $post_type): bool
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### wp_stream_log_data
@@ -58,8 +59,9 @@ public wp_stream_log_data(array $data): array
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

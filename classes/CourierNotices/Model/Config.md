@@ -49,6 +49,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### setup_plugin_config
@@ -58,6 +59,7 @@ Define our configuration settings
 ```php
 private setup_plugin_config(): bool|mixed
 ```
+
 
 
 
@@ -95,6 +97,7 @@ public get(string $name): bool|mixed
 
 
 
+
 ***
 
 ### set
@@ -118,6 +121,7 @@ public set(string $name, mixed $value): $this
 |-----------|------|-------------|
 | `$name` | **string** | The name of the property to set. |
 | `$value` | **mixed** | The value of the property being set. |
+
 
 
 
@@ -148,8 +152,9 @@ public import(array|object $var): $this|bool
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

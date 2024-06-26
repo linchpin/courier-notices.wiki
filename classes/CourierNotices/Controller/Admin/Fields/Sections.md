@@ -32,6 +32,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### do_settings_sections
@@ -56,6 +57,7 @@ add_settings_section() and add_settings_field()
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$page` | **string** | The slug name of the page whose settings sections you want to output. |
+
 
 
 
@@ -89,8 +91,9 @@ rather than directly.
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

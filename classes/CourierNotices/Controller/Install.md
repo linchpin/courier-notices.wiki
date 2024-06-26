@@ -49,6 +49,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### register_actions
@@ -58,6 +59,7 @@ Registers hooks and filters
 ```php
 public register_actions(): mixed
 ```
+
 
 
 
@@ -89,6 +91,7 @@ public add_capabilities(): mixed
 
 
 
+
 ***
 
 ### check_for_updates
@@ -98,6 +101,7 @@ Checks to see if we have any updates.
 ```php
 public check_for_updates(): mixed
 ```
+
 
 
 
@@ -137,6 +141,7 @@ private insert_term_meta(array $term, string $class_name, string $hex_color): mi
 
 
 
+
 ***
 
 ### install
@@ -157,8 +162,9 @@ public install(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

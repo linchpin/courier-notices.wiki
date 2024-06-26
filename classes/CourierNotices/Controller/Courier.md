@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### remove_editor_styles
@@ -52,6 +53,7 @@ This is needed for BOTH the classic editor as well as when utilizing the Block e
 
 
 
+
 ***
 
 ### add_expired_status
@@ -61,6 +63,7 @@ Adds a custom post status for expired notices
 ```php
 public add_expired_status(): mixed
 ```
+
 
 
 
@@ -98,6 +101,7 @@ public post_updated_messages(array $messages): mixed
 
 
 
+
 ***
 
 ### views_addition
@@ -124,6 +128,7 @@ public views_addition(array $views): array
 
 
 
+
 ***
 
 ### get_scope_options
@@ -145,6 +150,7 @@ private get_scope_options(): array|mixed|void
 **Return Value:**
 
 List of public/visible post types.
+
 
 
 
@@ -174,6 +180,7 @@ public get_notice_selected_type(mixed $post_id): string
 
 
 
+
 ***
 
 ### save_post_courier_notice
@@ -197,6 +204,7 @@ public save_post_courier_notice(int $post_id, object|array $post): mixed
 |-----------|------|-------------|
 | `$post_id` | **int** | The post ID. |
 | `$post` | **object&#124;array** | The post object. |
+
 
 
 
@@ -229,6 +237,7 @@ public wp_insert_post(int $post_id, array|\WP_Post $post, bool $update): mixed
 
 
 
+
 ***
 
 ### query_vars
@@ -251,6 +260,7 @@ public query_vars(array $vars): array
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$vars` | **array** | Array of vars. |
+
 
 
 
@@ -281,6 +291,7 @@ public request(array $vars): mixed
 
 
 
+
 ***
 
 ### pre_get_posts
@@ -303,6 +314,7 @@ public pre_get_posts(object $query): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$query` | **object** | Query object. |
+
 
 
 
@@ -333,6 +345,7 @@ public template_include(string $template): string
 
 
 
+
 ***
 
 ### document_title_parts
@@ -355,6 +368,7 @@ public document_title_parts(mixed $title): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$title` | **mixed** | The title. |
+
 
 
 
@@ -387,8 +401,9 @@ public post_class(array $classes, string $class, int $post_id): array
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

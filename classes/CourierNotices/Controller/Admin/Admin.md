@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### post_updated_messages
@@ -62,6 +63,7 @@ Array of messages
 
 
 
+
 ***
 
 ### manage_posts_columns
@@ -84,6 +86,7 @@ public manage_posts_columns(array $columns): array
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$columns` | **array** | The post columns. |
+
 
 
 
@@ -115,6 +118,7 @@ public manage_posts_custom_column(array $column, int $post_id): mixed
 
 
 
+
 ***
 
 ### admin_notices
@@ -125,6 +129,7 @@ alert the user that the person will not see this notice because it has been dism
 ```php
 public admin_notices(): mixed
 ```
+
 
 
 
@@ -162,6 +167,7 @@ public admin_enqueue_scripts(string $hook): mixed
 
 
 
+
 ***
 
 ### admin_enqueue_styles
@@ -184,6 +190,7 @@ public admin_enqueue_styles(string $hook): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$hook` | **string** | The hook. |
+
 
 
 
@@ -216,6 +223,13 @@ private get_timestamp(string $date, string $duration): int
 
 
 
+**Throws:**
+<p>If anything goes wrong.</p>
+
+- [`Exception`](../../../Exception.md)
+
+
+
 ***
 
 ### filter_courier_notices
@@ -243,8 +257,9 @@ public filter_courier_notices(string $post_type, string $which): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

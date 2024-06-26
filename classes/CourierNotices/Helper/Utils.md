@@ -33,6 +33,7 @@ be disabled with the DISABLE_CRON constant
 
 
 
+
 ***
 
 ### get_safe_markup
@@ -54,6 +55,7 @@ public static get_safe_markup(): mixed|void
 
 
 
+
 ***
 
 ### get_random_color
@@ -68,6 +70,7 @@ public static get_random_color(): mixed
 
 
 * This method is **static**.
+
 
 
 
@@ -103,8 +106,9 @@ public static courier_notices_debug_log(mixed|array|object|string $output, strin
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

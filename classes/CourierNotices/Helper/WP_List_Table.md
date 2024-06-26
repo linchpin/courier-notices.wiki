@@ -191,6 +191,7 @@ the default $args.
 
 
 
+
 ***
 
 ### __get
@@ -218,6 +219,7 @@ public __get(string $name): mixed
 **Return Value:**
 
 Property.
+
 
 
 
@@ -252,6 +254,7 @@ Newly-set property.
 
 
 
+
 ***
 
 ### __isset
@@ -282,6 +285,7 @@ Whether the property is set.
 
 
 
+
 ***
 
 ### __unset
@@ -304,6 +308,7 @@ public __unset(string $name): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$name` | **string** | Property to unset. |
+
 
 
 
@@ -339,6 +344,7 @@ Return value of the callback, false otherwise.
 
 
 
+
 ***
 
 ### ajax_user_can
@@ -359,6 +365,7 @@ public ajax_user_can(): mixed
 
 
 
+
 ***
 
 ### prepare_items
@@ -368,6 +375,7 @@ Prepares the list of items for displaying.
 ```php
 public prepare_items(): mixed
 ```
+
 
 
 
@@ -405,6 +413,7 @@ protected set_pagination_args(array|string $args): mixed
 
 
 
+
 ***
 
 ### get_pagination_arg
@@ -435,6 +444,7 @@ Number of items that correspond to the given pagination argument.
 
 
 
+
 ***
 
 ### has_items
@@ -455,6 +465,7 @@ public has_items(): bool
 
 
 
+
 ***
 
 ### no_items
@@ -464,6 +475,7 @@ Message to be displayed when there are no items
 ```php
 public no_items(): mixed
 ```
+
 
 
 
@@ -502,6 +514,7 @@ public search_box(string $text, string $input_id): mixed
 
 
 
+
 ***
 
 ### get_views
@@ -512,6 +525,7 @@ of views available on this table.
 ```php
 protected get_views(): array
 ```
+
 
 
 
@@ -543,6 +557,7 @@ public views(): mixed
 
 
 
+
 ***
 
 ### get_bulk_actions
@@ -553,6 +568,7 @@ of bulk actions available on this table.
 ```php
 protected get_bulk_actions(): array
 ```
+
 
 
 
@@ -590,6 +606,7 @@ protected bulk_actions(string $which = &#039;&#039;): mixed
 
 
 
+
 ***
 
 ### current_action
@@ -611,6 +628,7 @@ public current_action(): string|false
 **Return Value:**
 
 The action name or False if no action was selected
+
 
 
 
@@ -641,6 +659,7 @@ protected row_actions(string[] $actions, bool $always_visible = false): string
 
 
 
+
 ***
 
 ### months_dropdown
@@ -667,6 +686,7 @@ protected months_dropdown(string $post_type): mixed
 
 
 
+
 ***
 
 ### view_switcher
@@ -689,6 +709,7 @@ protected view_switcher(string $current_mode): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$current_mode` | **string** |  |
+
 
 
 
@@ -720,6 +741,7 @@ protected comments_bubble(int $post_id, int $pending_comments): mixed
 
 
 
+
 ***
 
 ### get_pagenum
@@ -729,6 +751,7 @@ Get the current page number
 ```php
 public get_pagenum(): int
 ```
+
 
 
 
@@ -767,6 +790,7 @@ protected get_items_per_page(string $option, int $default = 20): int
 
 
 
+
 ***
 
 ### pagination
@@ -793,6 +817,7 @@ protected pagination(string $which): mixed
 
 
 
+
 ***
 
 ### get_columns
@@ -803,6 +828,7 @@ Get a list of columns. The format is:
 ```php
 public get_columns(): array
 ```
+
 
 
 
@@ -837,6 +863,7 @@ The second format will make the initial sorting order be descending
 
 
 
+
 ***
 
 ### get_default_primary_column_name
@@ -858,6 +885,7 @@ protected get_default_primary_column_name(): string
 **Return Value:**
 
 Name of the default primary column, in this case, an empty string.
+
 
 
 
@@ -885,6 +913,7 @@ Name of the default primary column.
 
 
 
+
 ***
 
 ### get_primary_column_name
@@ -909,6 +938,7 @@ The name of the primary column.
 
 
 
+
 ***
 
 ### get_column_info
@@ -929,6 +959,7 @@ protected get_column_info(): array
 
 
 
+
 ***
 
 ### get_column_count
@@ -938,6 +969,7 @@ Return number of visible columns
 ```php
 public get_column_count(): int
 ```
+
 
 
 
@@ -975,6 +1007,7 @@ public print_column_headers(bool $with_id = true): mixed
 
 
 
+
 ***
 
 ### display
@@ -984,6 +1017,7 @@ Display the table
 ```php
 public display(): mixed
 ```
+
 
 
 
@@ -1019,6 +1053,7 @@ List of CSS classes for the table tag.
 
 
 
+
 ***
 
 ### display_tablenav
@@ -1041,6 +1076,7 @@ protected display_tablenav(string $which): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$which` | **string** |  |
+
 
 
 
@@ -1071,6 +1107,7 @@ protected extra_tablenav(string $which): mixed
 
 
 
+
 ***
 
 ### display_rows_or_placeholder
@@ -1091,6 +1128,7 @@ public display_rows_or_placeholder(): mixed
 
 
 
+
 ***
 
 ### display_rows
@@ -1100,6 +1138,7 @@ Generate the table rows
 ```php
 public display_rows(): mixed
 ```
+
 
 
 
@@ -1137,6 +1176,7 @@ public single_row(object $item): mixed
 
 
 
+
 ***
 
 ### column_default
@@ -1160,6 +1200,7 @@ protected column_default(object $item, string $column_name): mixed
 |-----------|------|-------------|
 | `$item` | **object** |  |
 | `$column_name` | **string** |  |
+
 
 
 
@@ -1190,6 +1231,7 @@ protected column_cb(object $item): mixed
 
 
 
+
 ***
 
 ### single_row_columns
@@ -1212,6 +1254,7 @@ protected single_row_columns(object $item): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$item` | **object** | The current item |
+
 
 
 
@@ -1248,6 +1291,7 @@ The row actions HTML, or an empty string if the current column is the primary co
 
 
 
+
 ***
 
 ### ajax_response
@@ -1257,6 +1301,7 @@ Handle an incoming ajax request (called from admin-ajax.php)
 ```php
 public ajax_response(): mixed
 ```
+
 
 
 
@@ -1288,8 +1333,9 @@ public _js_vars(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

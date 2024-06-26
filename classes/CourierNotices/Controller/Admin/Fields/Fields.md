@@ -55,6 +55,7 @@ Echos our field html
 
 
 
+
 ***
 
 ### add_select
@@ -77,6 +78,7 @@ public static add_select(array $args): mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$args` | **array** | Args for Customization. |
+
 
 
 
@@ -107,6 +109,7 @@ public static add_checkbox(array $args): mixed
 
 
 
+
 ***
 
 ### add_table
@@ -133,8 +136,9 @@ public static add_table(array $args): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

@@ -94,6 +94,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### get_args
@@ -103,6 +104,7 @@ Returns the arguments
 ```php
 public get_args(): array
 ```
+
 
 
 
@@ -140,6 +142,7 @@ public get_styles(string|mixed $fields = &#039;all&#039;): array|mixed|void
 
 
 
+
 ***
 
 ### get_styles_options
@@ -160,8 +163,9 @@ public get_styles_options(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

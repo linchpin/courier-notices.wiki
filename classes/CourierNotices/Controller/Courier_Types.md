@@ -49,6 +49,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### add_templates
@@ -58,6 +59,7 @@ Get the row template
 ```php
 public add_templates(): mixed
 ```
+
 
 
 
@@ -89,6 +91,7 @@ public add_type(): mixed
 
 
 
+
 ***
 
 ### update_type
@@ -109,6 +112,7 @@ public update_type(): mixed
 
 
 
+
 ***
 
 ### delete_type
@@ -118,6 +122,7 @@ Delete a courier notice type.
 ```php
 public delete_type(): mixed
 ```
+
 
 
 
@@ -160,6 +165,7 @@ private insert_term_meta(array $term, string $class_name = &#039;&#039;, string 
 
 
 
+
 ***
 
 ### save_css_transient
@@ -180,8 +186,9 @@ Loop through all available courier_type terms
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

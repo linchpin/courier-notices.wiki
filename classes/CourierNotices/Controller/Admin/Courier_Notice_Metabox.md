@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### add_meta_boxes
@@ -41,6 +42,7 @@ Add an option for selecting notice type
 ```php
 public add_meta_boxes(): mixed
 ```
+
 
 
 
@@ -79,6 +81,7 @@ Assign a notice to a specific user in within WordPress
 
 
 
+
 ***
 
 ### post_submitbox_misc_actions
@@ -99,8 +102,9 @@ public post_submitbox_misc_actions(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

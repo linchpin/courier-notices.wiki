@@ -55,6 +55,7 @@ public __construct(null $config = null): mixed
 
 
 
+
 ***
 
 ### load_assets
@@ -64,6 +65,7 @@ Load all assets on boot-up
 ```php
 public load_assets(): void
 ```
+
 
 
 
@@ -102,6 +104,7 @@ public render(string $file, string $view_dir = null): void
 
 
 
+
 ***
 
 ### assign
@@ -125,6 +128,7 @@ public assign(string $variable, mixed $value): void
 |-----------|------|-------------|
 | `$variable` | **string** | Name variable to assign. |
 | `$value` | **mixed** | Value variable for assign. |
+
 
 
 
@@ -160,6 +164,7 @@ $html HTML output as string
 
 
 
+
 ***
 
 ### init_assignments
@@ -180,8 +185,9 @@ protected init_assignments(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

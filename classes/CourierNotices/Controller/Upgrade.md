@@ -49,6 +49,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### register_actions
@@ -58,6 +59,7 @@ Registers hooks and filters
 ```php
 public register_actions(): mixed
 ```
+
 
 
 
@@ -89,6 +91,7 @@ public upgrade(): mixed
 
 
 
+
 ***
 
 ### show_review_nag
@@ -109,8 +112,14 @@ Because it's awesome! -Patrick Swayze
 
 
 
+**Throws:**
+
+- [`Exception`](../../Exception.md)
+
+
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

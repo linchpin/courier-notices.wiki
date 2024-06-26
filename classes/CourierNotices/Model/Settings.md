@@ -70,6 +70,7 @@ public __construct(string $option_key = &#039;courier_settings&#039;): mixed
 
 
 
+
 ***
 
 ### get_settings
@@ -79,6 +80,7 @@ Get saved settings
 ```php
 public get_settings(): array
 ```
+
 
 
 
@@ -116,6 +118,7 @@ public get_setting(string $key = &#039;&#039;): mixed|null
 
 
 
+
 ***
 
 ### save_setting
@@ -139,6 +142,7 @@ Array keys must be whitelisted (see $this->defaults)
 |-----------|------|-------------|
 | `$key` | **string** | The setting name. |
 | `$value` | **mixed** | The value of the setting. |
+
 
 
 
@@ -169,6 +173,7 @@ public save_settings_array(mixed $settings = array()): mixed
 
 
 
+
 ***
 
 ### save_settings
@@ -195,8 +200,9 @@ Array keys must be whitelisted (see $this->defaults)
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

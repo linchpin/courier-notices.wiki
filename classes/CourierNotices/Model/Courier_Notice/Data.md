@@ -32,6 +32,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### get_global_notices
@@ -54,6 +55,7 @@ public get_global_notices(array $args = array()): array|bool|mixed
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$args` | **array** | array of arguments. |
+
 
 
 
@@ -86,6 +88,7 @@ public get_dismissible_global_notices(array $args = array(), array $ajax_post_da
 
 
 
+
 ***
 
 ### get_persistent_global_notices
@@ -109,6 +112,7 @@ public get_persistent_global_notices(array $args = array(), mixed $global_notice
 |-----------|------|-------------|
 | `$args` | **array** | Array of arguments. |
 | `$global_notices` | **mixed** |  |
+
 
 
 
@@ -140,6 +144,7 @@ public get_notices(array $args = array(), array $ajax_post_data = array()): arra
 
 
 
+
 ***
 
 ### get_global_dismissed_notices
@@ -162,6 +167,7 @@ public get_global_dismissed_notices(int $user_id): array|void
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$user_id` | **int** | The ID of the user to get notices for. |
+
 
 
 
@@ -192,6 +198,7 @@ public get_user_notices(array $args = array()): array
 
 
 
+
 ***
 
 ### get_notice_meta
@@ -218,8 +225,9 @@ public get_notice_meta(int $courier_notice_id): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

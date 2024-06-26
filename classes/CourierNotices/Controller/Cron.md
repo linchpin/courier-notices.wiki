@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### init
@@ -41,6 +42,7 @@ Add our events for expiring notices
 ```php
 public init(): mixed
 ```
+
 
 
 
@@ -78,6 +80,7 @@ public add_courier_cron_interval(array $schedules): mixed
 
 
 
+
 ***
 
 ### courier_purge
@@ -87,6 +90,7 @@ Delete Courier notices that are older than 6 months.
 ```php
 public courier_purge(): mixed
 ```
+
 
 
 
@@ -118,8 +122,9 @@ public courier_expire(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

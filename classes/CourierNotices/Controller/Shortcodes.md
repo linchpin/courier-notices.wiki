@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### courier_notices
@@ -54,6 +55,7 @@ public courier_notices(array $atts = array()): false|string
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$atts` | **array** | Array of attributes. |
+
 
 
 
@@ -85,8 +87,9 @@ public courier_notice(array $atts, string $content = null): false|string|void
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

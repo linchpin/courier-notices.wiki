@@ -33,6 +33,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### register_routes
@@ -42,6 +43,7 @@ Register the routes for the objects of the controller.
 ```php
 public register_routes(): mixed
 ```
+
 
 
 
@@ -79,6 +81,7 @@ public get_notice(\WP_REST_Request $request): \WP_Error|\WP_REST_Response
 
 
 
+
 ***
 
 ### dismiss_notice
@@ -86,7 +89,7 @@ public get_notice(\WP_REST_Request $request): \WP_Error|\WP_REST_Response
 Disable a notice in the front end.
 
 ```php
-public dismiss_notice( $request): \WP_REST_Response
+public dismiss_notice(mixed $request): \WP_REST_Response
 ```
 
 
@@ -100,7 +103,8 @@ public dismiss_notice( $request): \WP_REST_Response
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `$request` | **** | WP_REST_Request |
+| `$request` | **mixed** | WP_REST_Request |
+
 
 
 
@@ -131,6 +135,7 @@ public get_dismiss_notice_permissions_check(\WP_REST_Request $request): \WP_Erro
 
 
 
+
 ***
 
 ### display_notices
@@ -157,6 +162,7 @@ public display_notices(\WP_REST_Request $request): \WP_Error|\WP_REST_Response
 
 
 
+
 ***
 
 ### get_notice_permissions_check
@@ -166,6 +172,7 @@ Check if a given request has access to get items
 ```php
 public get_notice_permissions_check(): \WP_Error|bool
 ```
+
 
 
 
@@ -203,6 +210,7 @@ public get_item_permissions_check(\WP_REST_Request $request): \WP_Error|bool
 
 
 
+
 ***
 
 ### prepare_item_for_response
@@ -230,6 +238,7 @@ public prepare_item_for_response(mixed $item, \WP_REST_Request $request): mixed
 
 
 
+
 ***
 
 ### get_collection_params
@@ -250,8 +259,9 @@ public get_collection_params(): array
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

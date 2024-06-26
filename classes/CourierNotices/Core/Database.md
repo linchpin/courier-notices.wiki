@@ -80,6 +80,7 @@ public __construct(): mixed
 
 
 
+
 ***
 
 ### get_columns
@@ -100,6 +101,7 @@ public get_columns(): array
 
 
 
+
 ***
 
 ### get_column_defaults
@@ -109,6 +111,7 @@ Returns the default column values
 ```php
 public get_column_defaults(): array
 ```
+
 
 
 
@@ -146,6 +149,7 @@ public get(string $row_id): object
 
 
 
+
 ***
 
 ### get_by
@@ -173,6 +177,7 @@ public get_by(string $column, int $row_id): object
 
 
 
+
 ***
 
 ### get_column
@@ -196,6 +201,7 @@ public get_column(string $column, int $row_id): string
 |-----------|------|-------------|
 | `$column` | **string** | The column. |
 | `$row_id` | **int** | The ID of the row. |
+
 
 
 
@@ -228,6 +234,7 @@ public get_column_by(string $column, string $column_where, string $column_value)
 
 
 
+
 ***
 
 ### insert
@@ -251,6 +258,7 @@ public insert(array $data, string $type = &#039;&#039;): int
 |-----------|------|-------------|
 | `$data` | **array** | Array of data. |
 | `$type` | **string** | Type of data to insert. |
+
 
 
 
@@ -283,6 +291,7 @@ public update(int $row_id, array $data = array(), string $where = &#039;&#039;):
 
 
 
+
 ***
 
 ### delete
@@ -305,6 +314,7 @@ public delete(int $row_id): bool
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `$row_id` | **int** | The ID of the row to delete. |
+
 
 
 
@@ -339,8 +349,9 @@ If the table name exists
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

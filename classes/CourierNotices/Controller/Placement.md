@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### place_header_notices
@@ -45,6 +46,7 @@ public static place_header_notices(): mixed
 
 
 * This method is **static**.
+
 
 
 
@@ -72,6 +74,7 @@ public static place_footer_notices(): mixed
 
 
 
+
 ***
 
 ### place_modal_notices
@@ -92,8 +95,9 @@ public static place_modal_notices(): mixed
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26

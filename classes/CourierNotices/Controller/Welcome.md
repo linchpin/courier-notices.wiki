@@ -32,6 +32,7 @@ public register_actions(): mixed
 
 
 
+
 ***
 
 ### update_welcome_panel
@@ -41,6 +42,7 @@ Close our welcome panel if the user doesn't want to see it anymore.
 ```php
 public update_welcome_panel(): mixed
 ```
+
 
 
 
@@ -72,6 +74,7 @@ public admin_notices(): mixed
 
 
 
+
 ***
 
 ### welcome_message
@@ -81,6 +84,7 @@ Output our welcome markup for first time users
 ```php
 public welcome_message(): mixed
 ```
+
 
 
 
@@ -112,8 +116,9 @@ Only show the message when installing an individual message.
 
 
 
+
 ***
 
 
 ***
-> Automatically generated from source code comments on 2023-02-22 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated on 2024-06-26
