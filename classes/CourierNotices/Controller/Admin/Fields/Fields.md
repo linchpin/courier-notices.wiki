@@ -141,4 +141,4 @@ public static add_table(array $args): mixed
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26

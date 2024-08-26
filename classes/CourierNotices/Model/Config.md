@@ -157,4 +157,4 @@ public import(array|object $var): $this|bool
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26

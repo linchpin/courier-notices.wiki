@@ -230,4 +230,4 @@ public get_notice_meta(int $courier_notice_id): mixed
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26

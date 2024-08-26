@@ -94,4 +94,4 @@ public exclude_courier_notice_from_search(bool $value, string $post_type): bool
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26

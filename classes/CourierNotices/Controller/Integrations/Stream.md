@@ -64,4 +64,4 @@ public wp_stream_log_data(array $data): array
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26

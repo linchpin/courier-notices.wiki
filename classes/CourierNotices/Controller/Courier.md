@@ -406,4 +406,4 @@ public post_class(array $classes, string $class, int $post_id): array
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26

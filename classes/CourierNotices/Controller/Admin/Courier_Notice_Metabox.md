@@ -35,6 +35,34 @@ public register_actions(): mixed
 
 ***
 
+### disable_block_editor
+
+Disable the block editor for courier notices
+
+```php
+public disable_block_editor(mixed $current_status, mixed $post_type): mixed
+```
+
+Until we create blocks
+
+
+
+
+
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `$current_status` | **mixed** |  |
+| `$post_type` | **mixed** |  |
+
+
+
+
+
+***
+
 ### add_meta_boxes
 
 Add an option for selecting notice type
@@ -107,4 +135,4 @@ public post_submitbox_misc_actions(): mixed
 
 
 ***
-> Automatically generated on 2024-06-26
+> Automatically generated on 2024-08-26
