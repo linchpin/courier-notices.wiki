@@ -168,4 +168,4 @@ public get_styles_options(): mixed
 
 
 ***
-> Automatically generated on 2024-08-26
+> Automatically generated on 2025-05-02
