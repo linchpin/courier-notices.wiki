@@ -133,4 +133,4 @@ public get_settings(\WP_REST_Request $request): string
 
 
 ***
-> Automatically generated on 2025-05-02
+> Automatically generated on 2025-07-08

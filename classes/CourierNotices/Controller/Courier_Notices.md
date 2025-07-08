@@ -195,4 +195,4 @@ public register_taxonomies(): mixed
 
 
 ***
-> Automatically generated on 2025-05-02
+> Automatically generated on 2025-07-08
